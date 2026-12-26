@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DRIFT & STUNT</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    #controls-guide {
+      position: fixed;
+      top: auto !important;
+      bottom: 16px !important;
+      left: 16px !important;
+      z-index: 20;
+    }
+  </style>
+</head>
+<body>
+  <div id="loading">Initializing game...</div>
+
+  <div id="hud">
+    <div id="speed">0</div>
+    <div id="unit">KM/H</div>
+  </div>
+
+  <div id="controls-guide">
+    <div><kbd>W</kbd> / <kbd>↑</kbd> : Accelerate</div>
+    <div><kbd>S</kbd> / <kbd>↓</kbd> : Brake / Reverse</div>
+    <div><kbd>A</kbd> <kbd>D</kbd> / <kbd>←</kbd> <kbd>→</kbd> : Steer Left / Right</div>
+    <div><kbd>Space</kbd> : Handbrake (Drift) | <kbd>R</kbd> : Reset Car</div>
+    <div><kbd>C</kbd> : Switch Camera | Right-Click: Rotate Cam | <kbd>M</kbd> : Mute/Unmute</div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
